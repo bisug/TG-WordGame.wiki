@@ -1,62 +1,64 @@
-# Getting Started
+# ◈ Getting Started
 
-Follow these steps to set up and run your own instance of WordSeek.
+This guide will help you set up your own instance of WordSeek. Whether you want to run it locally for development or host it for a community, follow these steps.
 
-## Requirements
-Ensure you have the following installed:
-- **Bun.js** (v1.1 or higher)
-- **PostgreSQL**
-- **Redis** or Valkey
-- **Telegram Bot Token** from [@BotFather](https://t.me/BotFather)
+---
 
-## Installation
+### ◈ Prerequisites
+Before you begin, ensure you have the following installed and ready:
+▪ **Bun.js**: The recommended runtime for WordSeek. [Install Bun](https://bun.sh/).  
+▪ **PostgreSQL**: A running instance of Postgres database.  
+▪ **Redis**: A running instance of Redis for caching and queues.  
+▪ **Telegram Bot Token**: Create a bot via [@BotFather](https://t.me/BotFather).  
 
-1. **Clone the repository**:
+---
+
+### ◈ Installation Steps
+
+1. **Clone the Repository**
    ```bash
    git clone https://github.com/bisug/TG-WordGame
    cd TG-WordGame
    ```
 
-2. **Install dependencies**:
+2. **Install Dependencies**
    ```bash
    bun install
    ```
 
-## Configuration
-
-1. **Environment Variables**:
-   Copy the example environment file:
+3. **Configure Environment Variables**
+   Copy the example environment file and fill in your details:
    ```bash
    cp .env.example .env
    ```
+   ▸ **Key Variables to Set**:
+   - `BOT_TOKEN`: Your bot token from BotFather.
+   - `DATABASE_URL`: Your Postgres connection string.
+   - `REDIS_URI`: Your Redis connection string.
+   - `ADMIN_USERS`: Your Telegram User ID (get it from [@userinfobot](https://t.me/userinfobot)).
 
-2. **Key Settings**:
-   - `BOT_TOKEN`: Your Telegram Bot token.
-   - `DATABASE_URL`: PostgreSQL connection string.
-   - `REDIS_URI`: Redis connection string.
-   - `DAILY_WORDLE_SECRET`: Random string for generation.
-   - `ADMIN_USERS`: Telegram User IDs (space separated).
-
-## Database Setup
-
-1. **Run Migrations**:
+4. **Initialize the Database**
+   Run the migrations to create the necessary tables:
    ```bash
    bun run db:migrate
    ```
 
-2. **Seed Database (Optional)**:
+5. **Start the Bot**
    ```bash
-   bun run db:seed
+   bun run start
+   ```
+   For development with auto-reload:
+   ```bash
+   bun run dev
    ```
 
-## Running the Bot
+---
 
-- **Development Mode**: `bun run dev`
-- **Production Mode**: `bun run start`
+### ◈ Basic Configuration
+Once the bot is running, you should:
+1. Start a chat with the bot and send `/start`.
+2. Add the bot to a group and promote it to Admin (required for reading messages and managing topics).
+3. Set up your game topics if using a Forum group with `/setgametopic`.
 
-## Troubleshooting
-- Verify `.env` values.
-- Ensure services (Postgres/Redis) are running.
-- Check console logs for error messages.
-
-Next: Learn how to play in the [[Gameplay Guide]].
+---
+*Next: For production hosting options, check the [[Deployment Guide]].*

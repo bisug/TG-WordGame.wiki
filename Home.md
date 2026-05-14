@@ -1,26 +1,40 @@
-# Welcome to the WordSeek Wiki
+# ◈ WordSeek Wiki
 
-WordSeek is a high-performance Telegram Word Game bot inspired by Wordle. This wiki provides comprehensive documentation for players and developers.
-
-## Quick Links
-- **Playing the Game**: See the [[Gameplay Guide]].
-- **Bot Setup**: Follow [[Getting Started]] for installation.
-- **Commands**: Complete [[Commands Reference]].
-- **Deployment**: Hosting instructions in [[Deployment Guide]].
-
-## Features
-- **Multi-Length Modes**: 4, 5, or 6-letter words.
-- **Daily WordSeek**: Unique daily challenge in private chats.
-- **Multiplayer**: Group competition support.
-- **Leaderboards**: Global and group rankings.
-- **Forum Support**: Specialized Telegram Forum topic settings.
-
-## Tech Stack
-- **Bun.js**: JavaScript runtime.
-- **grammY**: Bot framework.
-- **PostgreSQL**: Relational database.
-- **Redis & BullMQ**: Caching and job queues.
-- **Kysely**: Type-safe SQL query builder.
+Welcome to the official WordSeek documentation. This wiki contains everything you need to play, manage, and deploy the WordSeek Telegram bot.
 
 ---
-*For support or suggestions, join our [Official Group](https://t.me/wordguesser) or contact the developer [@binamralamsal](https://t.me/binamralamsal).*
+
+### ◈ Quick Navigation
+▸ **[Gameplay Guide](Gameplay-Guide)** — Master the rules and mechanics.  
+▸ **[Getting Started](Getting-Started)** — Installation and basic setup.  
+▸ **[Commands Reference](Commands-Reference)** — Full list of player and admin commands.  
+▸ **[Deployment Guide](Deployment-Guide)** — Hosting instructions for various platforms.  
+
+---
+
+### ◈ Core Features
+▪ **Multi-Length Modes**: Support for 4, 5, and 6-letter word challenges.  
+▪ **Daily WordSeek**: Unique daily puzzles globally synced (Private Chat).  
+▪ **Multiplayer Support**: High-performance group gameplay with real-time feedback.  
+▪ **Leaderboards**: Competitive rankings for individuals, groups, and global players.  
+▪ **Forum Integration**: Advanced tools for Telegram Forum groups and topics.  
+
+---
+
+### ◈ Technical Overview
+WordSeek is engineered for reliability and performance:
+- **Language**: TypeScript
+- **Runtime**: Bun.js
+- **Bot Framework**: grammY
+- **Data Persistence**: PostgreSQL (Relational) & Redis (Cache/Queue)
+
+---
+
+### ◈ Support & Community
+If you encounter issues or have suggestions:
+- **Official Group**: [WordGuesser](https://t.me/wordguesser)
+- **Updates Channel**: [WordSeek Updates](https://t.me/WordSeek)
+- **Bug Reports**: Open an issue on [GitHub](https://github.com/bisug/TG-WordGame/issues)
+
+---
+*Maintained by the WordSeek Community.*

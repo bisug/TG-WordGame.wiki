@@ -1,2 +1,2 @@
 ---
-*WordSeek Documentation — 2026*
+*WordSeek Project — Engineered for performance and community fun.*
