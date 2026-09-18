@@ -9,6 +9,9 @@ Welcome to the official WordSeek documentation. This wiki contains everything yo
 ▸ **[Getting Started](Getting-Started)** — Installation and basic setup.  
 ▸ **[Commands Reference](Commands-Reference)** — Full list of player and admin commands.  
 ▸ **[Deployment Guide](Deployment-Guide)** — Hosting instructions for various platforms.  
+▸ **[Admin & Moderation](Admin-&-Moderation)** — Ban, captcha, tracking, and topic tools.  
+▸ **[Developer Guide](Developer-Guide)** — Architecture, tooling, and contributing.  
+▸ **[FAQ & Troubleshooting](FAQ-&-Troubleshooting)** — Common issues and fixes.  
 
 ---
 
@@ -23,10 +26,11 @@ Welcome to the official WordSeek documentation. This wiki contains everything yo
 
 ### ◈ Technical Overview
 WordSeek is engineered for reliability and performance:
-- **Language**: TypeScript
-- **Runtime**: Bun.js
-- **Bot Framework**: grammY
-- **Data Persistence**: PostgreSQL (Relational) & Redis (Cache/Queue)
+- **Language**: TypeScript 7 (native preview compiler)
+- **Runtime**: Bun (v1.4+), pinned via `.bun-version`
+- **Bot Framework**: grammY (Bot API 10.3), with the runner, auto-retry plugins
+- **Data Persistence**: PostgreSQL via Kysely (type-safe SQL) & Valkey/Redis (cache, rate limits, BullMQ queues)
+- **Tooling**: Biome (lint/format), Zod (env & session validation)
 
 ---
 
@@ -37,4 +41,4 @@ If you encounter issues or have suggestions:
 - **Bug Reports**: Open an issue on [GitHub](https://github.com/bisug/TG-WordGame/issues)
 
 ---
-*Maintained by the WordSeek Community.*
+*Maintained fork of [binamralamsal/WordSeek](https://github.com/binamralamsal/WordSeek), kept current by the WordSeek community.*

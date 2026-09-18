@@ -30,8 +30,11 @@ Railway is the easiest platform for WordSeek as it handles Bun, Postgres, and Re
 
 ### ◈ Self-Hosting (VPS/Docker)
 
+#### ▪ Nixpacks
+A `nixpacks.toml` is included for platforms that build from it (e.g. Railway Nixpacks builds).
+
 #### ▪ Using Docker Compose
-A `docker-compose.yml` file is provided for quick setup:
+A `docker-compose.yml` file is provided for quick setup (PostgreSQL + Valkey, pinned images):
 1. Edit the `env_file` or set variables directly in `docker-compose.yml`.
 2. Run the stack:
    ```bash
@@ -51,7 +54,7 @@ If you are running on a raw VPS without Docker:
 ### ◈ Environment Optimization
 ▸ **NODE_ENV**: Always set to `production` for better performance and logging.  
 ▸ **TIME_ZONE**: Set this to your local timezone (e.g., `Asia/Kolkata`) to ensure daily challenges reset at the correct time for your users.  
-▸ **Health Checks**: If using a platform that requires a port to be open (like Render), set `WEB_SERVICE=true`.
+▸ **Health Checks**: If using a platform that requires a port to be open (like Render), set `WEB_SERVICE=true` — the app then serves `/healthz` (DB check) and `/metrics` (Prometheus format).
 
 ---
 *Next: Learn how to manage your bot and groups in [[Admin & Moderation]].*
